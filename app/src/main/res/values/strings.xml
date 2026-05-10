@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">EdistynytMobiiliohjelmointi</string>
+    <string name="title_air_quality">Air Quality</string>
+    <string name="title_latest_measurements">Latest measurements in %1$s</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Failed to load data: %1$s</string>
+    <string name="select_city">Select City</string>
+    <string name="no_measurements">No measurements available for %1$s.</string>
 </resources>

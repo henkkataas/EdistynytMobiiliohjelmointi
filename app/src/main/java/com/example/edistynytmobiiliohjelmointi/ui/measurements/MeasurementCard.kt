@@ -10,6 +10,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.edistynytmobiiliohjelmointi.data.remote.responses.MeasurementDto
 
+// Tilaton korttikomponentti
 @Composable
 fun MeasurementCard(
     measurement: MeasurementDto,
@@ -24,6 +25,7 @@ fun MeasurementCard(
         Column(
             modifier = Modifier.padding(16.dp)
         ) {
+            // Parametrien muotoilu
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween
@@ -34,13 +36,14 @@ fun MeasurementCard(
                     color = Color.Gray
                 )
                 Text(
-                    text = measurement.timestamp.substring(11, 16), // Näyttää vain ajan HH:mm
+                    text = measurement.timestamp.substring(11, 16), // Näyttää ajan
                     style = MaterialTheme.typography.labelSmall
                 )
             }
 
             Spacer(modifier = Modifier.height(8.dp))
 
+            // Mittausarvon muotoilu
             Row(verticalAlignment = androidx.compose.ui.Alignment.Bottom) {
                 Text(
                     text = measurement.value.toString(),

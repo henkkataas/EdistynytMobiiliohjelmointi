@@ -9,6 +9,7 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import javax.inject.Singleton
 
+// Hilt hoitaa riippuvuuksien luomisen ja singleton pitää luodut oliot muistissa
 @Module
 @InstallIn(SingletonComponent::class)
 object AppModule {

@@ -1,0 +1,8 @@
+<resources>
+    <string name="title_air_quality">Ilmanlaatu</string>
+    <string name="title_latest_measurements">Viimeisimmät mittaukset kohteessa %1$s</string>
+    <string name="loading">Ladataan...</string>
+    <string name="error_loading">Tietojen haku epäonnistui: %1$s</string>
+    <string name="select_city">Valitse kaupunki</string>
+    <string name="no_measurements">Ei mittauksia kohteessa %1$s.</string>
+</resources>

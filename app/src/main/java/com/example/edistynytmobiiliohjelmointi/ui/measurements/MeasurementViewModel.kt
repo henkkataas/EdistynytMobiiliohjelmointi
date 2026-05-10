@@ -29,7 +29,7 @@ class MeasurementViewModel @Inject constructor(
                 is Resource.Success -> {
                     val rawItems = result.data ?: emptyList()
 
-                    // Ryhmitellään mittaukset parametrin mukaan
+                    // Ryhmitellään mittaukset parametrin mukaan ja päivitetään käyttöliittymä
                     // Valitaan jokaisesta ryhmästä kaikkein uusin aikaleiman perusteella.
                     val latestItems = rawItems
                         .groupBy { it.parameter }
@@ -45,13 +45,14 @@ class MeasurementViewModel @Inject constructor(
                         items = latestItems,
                         isLoading = false
                     )
-                }// Virheen käsittely
+                }// Virheenhallinta
                 is Resource.Error -> {
                     _state.value = MeasurementState(
                         error = result.message,
                         isLoading = false
                     )
                 }
+
                 else -> Unit
             }
         }
@@ -61,6 +62,7 @@ class MeasurementViewModel @Inject constructor(
     private fun getCityNameById(id: Int): String {
         return when (id) {
             9287 -> "Helsinki"
+            4644 -> "Oulu Keskusta"
             else -> "Tuntematon paikka (ID: $id)"
         }
     }
