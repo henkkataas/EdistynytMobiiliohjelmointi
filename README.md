@@ -2,6 +2,8 @@
 
 Tämä on edistyneen mobiiliohjelmointikurssin harjoitustyö, joka toimii asiakassovelluksena itse rakennetulle ilmanlaatua seuraavalle taustajärjestelmälle (FastAPI + MySQL). Sovelluksen avulla käyttäjä voi tarkastella ajantasaisia ilmanlaatumittauksia valituilta mittausasemilta.
 
+Tekoälyä on käytetty sovelluksen teknisen toteutuksen suunnittelussa ja kansiorakenteen muotoilussa. Tekoälyä on myös käytetty tämän README:n suunnittelussa.
+
 ---
 
 ## Ominaisuudet
