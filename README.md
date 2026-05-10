@@ -42,3 +42,6 @@ Varmista, että FastAPI-backendisi ja MySQL-tietokantasi pyörivät taustalla os
 
 ### 2. Android-emulaattorin verkkoasetukset
 Koska Android-emulaattori pyörii omassa virtuaaliympäristössään, se viittaa tietokoneen localhostiin osoitteella `10.0.2.2`. Tämä on valmiiksi konfiguroitu sovelluksen AirQualityApi.kt -tiedostoon.
+
+### 3. Avaa projekti Android Studiossa
+Synkronoi Gradle-tiedostot ja valitse haluamasi emulaattori. 
